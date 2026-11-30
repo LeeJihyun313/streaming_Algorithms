@@ -1,0 +1,51 @@
+{
+  "N_tokens": 1013319,
+  "distinct_words": 49796,
+  "distinct_bigrams": 455814,
+  "bloom_inserted_distinct": 264226,
+  "bloom_negative_queries": 191588,
+  "hapax_words": 22008,
+  "top100_share": 0.47462447659621504,
+  "top10": [
+    [
+      "the",
+      69971
+    ],
+    [
+      "of",
+      36412
+    ],
+    [
+      "and",
+      28853
+    ],
+    [
+      "to",
+      26158
+    ],
+    [
+      "a",
+      23195
+    ],
+    [
+      "in",
+      21337
+    ],
+    [
+      "that",
+      10594
+    ],
+    [
+      "is",
+      10109
+    ],
+    [
+      "was",
+      9815
+    ],
+    [
+      "he",
+      9548
+    ]
+  ]
+}
